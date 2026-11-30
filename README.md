@@ -103,10 +103,10 @@ I have a _fixed_ paid sponsorship rate based on my channel's CPM, or Cost Per Mi
 <!-- SPONSORSHIP-RATE-START -->
 | Metric | Value |
 | --- | --- |
-| 90-day average views (V90) | **475,799** (10 long-form videos) |
-| Sponsorship rate ($15.00 CPM × V90) | **$7,140** |
+| 90-day average views (V90) | **505,749** (9 long-form videos) |
+| Sponsorship rate ($15.00 CPM × V90) | **$7,590** |
 
-_Rate calculation: 476K average views ÷ 1,000 × $15.00 CPM ≈ $7,140. Updated automatically on 2026-11-23._
+_Rate calculation: 506K average views ÷ 1,000 × $15.00 CPM ≈ $7,590. Updated automatically on 2026-11-30._
 <!-- SPONSORSHIP-RATE-END -->
 
 The rate is negotiable depending on the specific video and sponsorship.
